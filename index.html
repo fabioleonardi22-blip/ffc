@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cinque contro uno – L'archivio del bollettino ufficiale FFC</title>
+<meta name="description" content="Archivio digitale di Cinquecontrouno, Novecontrouno e SuperUltrà: il bollettino ufficiale della FFC, stagioni 2000-2004.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Archivo+Narrow:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f4efe3;--paper2:#ebe4d2;--ink:#14110d;--mute:#6b6254;--red:#c0182d;--line:#cfc6b0}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'Source Serif 4',Georgia,serif;font-size:17px;line-height:1.5}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+/* masthead */
+header.mast{border-bottom:4px double var(--ink);padding:22px 0 14px;text-align:center}
+.mast a{text-decoration:none}
+.mast h1{font-family:'Abril Fatface',serif;font-weight:400;font-size:clamp(34px,8vw,84px);letter-spacing:.01em;line-height:1;margin:0}
+.mast h1 span{color:var(--red)}
+.mast .sub{font-family:'Archivo Narrow',sans-serif;text-transform:uppercase;letter-spacing:.22em;font-size:13px;color:var(--mute);margin-top:8px}
+.strip{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;border-bottom:1px solid var(--ink);padding:9px 0;font-family:'Archivo Narrow',sans-serif;font-size:14px;text-transform:uppercase;letter-spacing:.08em}
+.strip nav{display:flex;gap:6px;flex-wrap:wrap}
+.strip nav a{padding:5px 11px;text-decoration:none;border:1px solid transparent}
+.strip nav a:hover{border-color:var(--ink)}
+.strip nav a.on{background:var(--ink);color:var(--paper)}
+form.search{display:flex}
+form.search input{font:inherit;font-family:'Source Serif 4',serif;text-transform:none;letter-spacing:0;padding:6px 10px;border:1px solid var(--ink);background:#fffdf6;width:220px;border-right:0;border-radius:0}
+form.search button{font-family:'Archivo Narrow',sans-serif;text-transform:uppercase;letter-spacing:.08em;background:var(--ink);color:var(--paper);border:1px solid var(--ink);padding:6px 12px;cursor:pointer;border-radius:0}
+/* home */
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:34px;padding:34px 0 26px;border-bottom:1px solid var(--line)}
+.hero h2{font-family:'Abril Fatface',serif;font-weight:400;font-size:clamp(28px,4.4vw,46px);line-height:1.05;margin:0 0 14px}
+.hero p{margin:0 0 12px;color:#2c261e}
+.hero .kick{font-family:'Archivo Narrow',sans-serif;text-transform:uppercase;letter-spacing:.16em;color:var(--red);font-size:13px;font-weight:700;margin-bottom:8px}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border:1px solid var(--ink);align-self:start}
+.stats div{padding:16px 14px;border-right:1px solid var(--ink);border-bottom:1px solid var(--ink)}
+.stats div:nth-child(2n){border-right:0}.stats div:nth-last-child(-n+2){border-bottom:0}
+.stats b{display:block;font-family:'Abril Fatface',serif;font-weight:400;font-size:40px;line-height:1;color:var(--red)}
+.stats span{font-family:'Archivo Narrow',sans-serif;text-transform:uppercase;letter-spacing:.1em;font-size:12px;color:var(--mute)}
+.seasons{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding:26px 0 8px}
+.scard{display:block;text-decoration:none;border:1px solid var(--ink);background:#fbf7ea;padding:0;position:relative;transition:transform .15s}
+.scard:hover{transform:translateY(-3px)}
+.scard img{width:100%;aspect-ratio:3/2;object-fit:cover;object-position:top;display:block;border-bottom:1px solid var(--ink);filter:grayscale(.3) contrast(1.05)}
+.scard .in{padding:12px 14px 14px}
+.scard .y{font-family:'Abril Fatface',serif;font-size:28px;line-height:1}
+.scard .c{font-family:'Archivo Narrow',sans-serif;text-transform:uppercase;font-size:12.5px;letter-spacing:.1em;color:var(--mute);margin-top:6px}
+h3.sec{font-family:'Archivo Narrow',sans-serif;text-transform:uppercase;letter-spacing:.18em;font-size:14px;margin:30px 0 14px;display:flex;align-items:center;gap:14px}
+h3.sec::after{content:"";flex:1;border-top:1px solid var(--ink)}
+/* grid of issues */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:20px 18px;padding-bottom:30px}
+.card{display:block;text-decoration:none}
+.card .th{background:#fff;border:1px solid var(--ink);box-shadow:4px 4px 0 var(--ink);aspect-ratio:210/297;overflow:hidden;transition:transform .15s,box-shadow .15s}
+.card:hover .th{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--red)}
+.card .th img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.card .n{font-family:'Archivo Narrow',sans-serif;text-transform:uppercase;letter-spacing:.08em;font-size:12.5px;color:var(--red);font-weight:700;margin:12px 0 2px}
+.card .t{font-weight:600;font-size:16px;line-height:1.25}
+.card .d{font-size:13px;color:var(--mute);margin-top:2px}
+.pagehead{padding:30px 0 6px}
+.pagehead h2{font-family:'Abril Fatface',serif;font-weight:400;font-size:clamp(32px,5vw,56px);margin:0;line-height:1}
+.pagehead p{margin:6px 0 0;color:var(--mute)}
+.crumb{font-family:'Archivo Narrow',sans-serif;text-transform:uppercase;letter-spacing:.1em;font-size:13px;margin-bottom:10px}
+.crumb a{color:var(--red)}
+/* reader */
+.reader{max-width:900px;margin:0 auto;padding:22px 20px 60px}
+.rbar{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:16px;font-family:'Archivo Narrow',sans-serif;text-transform:uppercase;letter-spacing:.08em;font-size:13.5px}
+.rbar .btns{display:flex;gap:8px;flex-wrap:wrap}
+.btn{display:inline-block;padding:7px 13px;border:1px solid var(--ink);text-decoration:none;background:#fbf7ea;cursor:pointer;font:inherit;font-family:'Archivo Narrow',sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--ink)}
+.btn:hover{background:var(--ink);color:var(--paper)}
+.btn.dis{opacity:.35;pointer-events:none}
+.reader h2{font-family:'Abril Fatface',serif;font-weight:400;font-size:clamp(26px,4vw,40px);line-height:1.05;margin:4px 0 4px}
+.reader .meta{color:var(--mute);margin-bottom:18px}
+.sheet{background:#fff;border:1px solid var(--ink);box-shadow:6px 6px 0 var(--ink);margin:0 0 26px;min-height:300px}
+.sheet img{display:block;width:100%;height:auto}
+.pn{font-family:'Archivo Narrow',sans-serif;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);text-align:center;margin:-14px 0 28px}
+/* search */
+.res{list-style:none;margin:0;padding:0}
+.res li{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.res img{width:74px;height:104px;object-fit:cover;object-position:top;border:1px solid var(--ink);flex:none;background:#fff}
+.res a.tt{font-weight:600;text-decoration:none}
+.res a.tt:hover{color:var(--red)}
+.res .sn{font-size:15px;color:#3a332a;margin-top:4px}
+mark{background:#ffe27a;padding:0 1px}
+footer{border-top:4px double var(--ink);margin-top:40px;padding:22px 0 40px;text-align:center;color:var(--mute);font-size:14px}
+footer b{font-family:'Archivo Narrow',sans-serif;text-transform:uppercase;letter-spacing:.14em;color:var(--ink)}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.seasons{grid-template-columns:repeat(2,1fr)}form.search input{width:150px}}
+@media(max-width:480px){body{font-size:16px}.grid{grid-template-columns:repeat(2,1fr);gap:16px 12px}.card .t{font-size:14.5px}.seasons{gap:12px}.scard .y{font-size:22px}}
+</style>
+</head>
+<body>
+<header class="mast"><div class="wrap">
+  <a href="#/"><h1>Cinque contro <span>Uno</span></h1></a>
+  <div class="sub">Ovvero come è andata la partita del venerdì · Bollettino ufficiale FFC · Archivio 2000–2004</div>
+</div></header>
+<div class="wrap">
+  <div class="strip">
+    <nav id="nav"></nav>
+    <form class="search" id="sf"><input id="q" type="search" placeholder="Cerca nei testi…" aria-label="Cerca"><button>Cerca</button></form>
+  </div>
+  <main id="app"></main>
+</div>
+<footer><div class="wrap"><b>Cinque contro uno</b><br>Archivio digitale del bollettino ufficiale della FFC, dalle copie originali in Word. Tutti i numeri sono consultabili pagina per pagina.</div></footer>
+
+<script>
+const SEASONS=[
+ {id:'2000-01',name:'Stagione 2000–01',note:'Anno 0 · Novecontrouno e i primi numeri'},
+ {id:'2001-02',name:'Stagione 2001–02',note:'Anno 1 · Il bollettino a pieno regime'},
+ {id:'2002-03',name:'Stagione 2002–03',note:'Anno 2 · Gold Number e SuperUltrà'},
+ {id:'2003-04',name:'Stagione 2003–04',note:'Anno 3 · Fino all\'amichevole di maggio'}
+];
+const MESI=['','gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre'];
+let DATA=[],SEARCH=null;
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function fdate(d){if(!d)return'';const[y,m,g]=d.split('-');return `${+g} ${MESI[+m]} ${y}`}
+function label(it){
+  const base=it.ser==='Speciali e comunicati'?it.f:`${it.ser} n. ${it.n??'—'}`;
+  return base;
+}
+function title(it){
+  if(it.m)return it.m.replace(/^FFC\s*[-–—]\s*/,'FFC – ').replace(/\s+(\d+)\s*[-–—]\s*(\d+)$/,' $1–$2');
+  return it.sn.length>90?it.sn.slice(0,88)+'…':it.sn;
+}
+function sortKey(it){return (it.d||'9999')+String(it.n??999).padStart(4,'0')}
+function order(a,b){
+  const ra={'Cinquecontrouno':0,'Novecontrouno':0,'SuperUltrà':1,'Speciali e comunicati':2};
+  return ra[a.ser]-ra[b.ser]||((a.n??999)-(b.n??999))||a.f.localeCompare(b.f,'it',{numeric:true});
+}
+function card(it){
+  return `<a class="card" href="#/n/${it.id}"><div class="th"><img loading="lazy" src="t/${it.id}.webp" alt=""></div>
+  <div class="n">${esc(label(it))}</div><div class="t">${esc(title(it))}</div>${it.d?`<div class="d">${fdate(it.d)}</div>`:''}</a>`;
+}
+function setNav(active){
+  $('#nav').innerHTML=`<a href="#/" class="${active==='home'?'on':''}">Home</a>`+SEASONS.map(s=>`<a href="#/s/${s.id}" class="${active===s.id?'on':''}">${s.id}</a>`).join('');
+}
+function home(){
+  setNav('home');document.title="Cinque contro uno – L'archivio del bollettino ufficiale FFC";
+  const pages=DATA.reduce((a,b)=>a+b.p,0);
+  const cards=SEASONS.map(s=>{const l=DATA.filter(x=>x.s===s.id).sort(order);const c=l[0];
+    return `<a class="scard" href="#/s/${s.id}"><img src="t/${c.id}.webp" alt="" loading="lazy"><div class="in"><div class="y">${s.id}</div><div class="c">${l.length} numeri · ${s.note.split(' · ')[0]}</div></div></a>`}).join('');
+  $('#app').innerHTML=`<section class="hero"><div><div class="kick">Archivio digitale</div>
+    <h2>Quattro stagioni di partite del venerdì, raccontate come meritavano.</h2>
+    <p>Pagelle, cronache, calciomercato, comunicati della curva e numeri speciali: tutto il bollettino ufficiale della FFC, dal primo numero dell'ottobre 2000 all'ultima amichevole del 2004.</p>
+    <p>Scegli una stagione, sfoglia i numeri pagina per pagina (con le frecce della tastiera) oppure cerca un nome o una frase in tutti i testi.</p></div>
+    <div class="stats"><div><b>${DATA.length}</b><span>Numeri</span></div><div><b>${pages}</b><span>Pagine</span></div><div><b>4</b><span>Stagioni</span></div><div><b>3</b><span>Testate</span></div></div></section>
+    <h3 class="sec">Le stagioni</h3><div class="seasons">${cards}</div>
+    <h3 class="sec">Le testate</h3><p style="margin-top:0"><b>Cinquecontrouno</b> e <b>Novecontrouno</b> sono le cronache delle partite; <b>SuperUltrà</b> è il periodico dei numeri speciali. Per ogni stagione trovi anche comunicati e speciali fuori serie.</p>`;
+  window.scrollTo(0,0);
+}
+function season(id){
+  const s=SEASONS.find(x=>x.id===id);if(!s)return home();
+  setNav(id);document.title=`${s.name} – Cinque contro uno`;
+  const list=DATA.filter(x=>x.s===id).sort(order);
+  const groups={};list.forEach(x=>(groups[x.ser]=groups[x.ser]||[]).push(x));
+  const names=Object.keys(groups).sort((a,b)=>(a==='Speciali e comunicati')-(b==='Speciali e comunicati'));
+  $('#app').innerHTML=`<div class="pagehead"><div class="crumb"><a href="#/">Archivio</a> / ${s.id}</div><h2>${s.name}</h2><p>${list.length} numeri · ${s.note}</p></div>`+
+   names.map(n=>`<h3 class="sec">${n} (${groups[n].length})</h3><div class="grid">${groups[n].map(card).join('')}</div>`).join('');
+  window.scrollTo(0,0);
+}
+function issue(id){
+  const it=DATA.find(x=>x.id===id);if(!it)return home();
+  setNav(it.s);
+  const list=DATA.filter(x=>x.s===it.s&&x.ser===it.ser).sort(order);
+  const i=list.findIndex(x=>x.id===id);const prev=list[i-1],next=list[i+1];
+  document.title=`${label(it)} – Cinque contro uno`;
+  let imgs='';for(let k=1;k<=it.p;k++)imgs+=`<div class="sheet"><img ${k>2?'loading="lazy"':''} src="p/${it.id}-${k}.webp" alt="${esc(label(it))}, pagina ${k}"></div>${it.p>1?`<div class="pn">Pagina ${k} di ${it.p}</div>`:''}`;
+  $('#app').innerHTML=`<div class="reader"><div class="crumb"><a href="#/">Archivio</a> / <a href="#/s/${it.s}">${it.s}</a> / ${esc(it.ser)}</div>
+   <h2>${esc(label(it))}${it.m?': '+esc(title(it)):''}</h2><div class="meta">${it.d?fdate(it.d)+' · ':''}Stagione ${it.s} · ${it.p} ${it.p>1?'pagine':'pagina'}</div>
+   <div class="rbar"><div class="btns">${prev?`<a class="btn" href="#/n/${prev.id}">← Precedente</a>`:`<span class="btn dis">← Precedente</span>`}${next?`<a class="btn" href="#/n/${next.id}">Successivo →</a>`:`<span class="btn dis">Successivo →</span>`}</div>
+   <div class="btns"><a class="btn" href="#/s/${it.s}">Tutti i numeri</a></div></div>
+   ${imgs}
+   <div class="rbar"><div class="btns">${prev?`<a class="btn" href="#/n/${prev.id}">← Precedente</a>`:''}${next?`<a class="btn" href="#/n/${next.id}">Successivo →</a>`:''}</div><a class="btn" href="#/s/${it.s}">Tutti i numeri</a></div></div>`;
+  window.scrollTo(0,0);
+}
+async function loadSearch(){if(!SEARCH){const r=await fetch('search.json');SEARCH=(await r.json()).map(([id,t])=>[id,t,t.toLowerCase()])}return SEARCH}
+function norm(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
+async function search(q){
+  setNav('');document.title=`Cerca “${q}” – Cinque contro uno`;
+  $('#app').innerHTML=`<div class="pagehead"><div class="crumb"><a href="#/">Archivio</a> / Ricerca</div><h2>Cerca “${esc(q)}”</h2><p>Sto cercando…</p></div>`;
+  const S=await loadSearch();const terms=norm(q).split(/\s+/).filter(Boolean);
+  const hits=[];
+  for(const [id,t,l] of S){const n=norm(t);if(terms.every(w=>n.includes(w)))hits.push([id,t,n])}
+  const byId=Object.fromEntries(DATA.map(d=>[d.id,d]));
+  hits.sort((a,b)=>byId[a[0]].s.localeCompare(byId[b[0]].s)||order(byId[a[0]],byId[b[0]]));
+  const re=new RegExp('('+terms.map(w=>w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')','gi');
+  const lis=hits.slice(0,80).map(([id,t,n])=>{
+    const it=byId[id];const pos=n.indexOf(terms[0]);const a=Math.max(0,pos-90);
+    let sn=t.slice(a,a+260);sn=(a>0?'… ':'')+esc(sn)+' …';
+    sn=sn.replace(new RegExp('('+terms.map(w=>esc(w).replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')','gi'),'<mark>$1</mark>');
+    return `<li><a href="#/n/${id}"><img src="t/${id}.webp" alt="" loading="lazy"></a><div><a class="tt" href="#/n/${id}">${esc(label(it))}${it.m?' · '+esc(title(it)):''}</a><div class="d" style="font-size:13px;color:var(--mute)">${it.s}${it.d?' · '+fdate(it.d):''}</div><div class="sn">${sn}</div></div></li>`}).join('');
+  $('#app').innerHTML=`<div class="pagehead"><div class="crumb"><a href="#/">Archivio</a> / Ricerca</div><h2>Cerca “${esc(q)}”</h2><p>${hits.length?`${hits.length} ${hits.length>1?'numeri trovati':'numero trovato'}${hits.length>80?' (mostro i primi 80)':''}`:'Nessun risultato. Prova con un\'altra parola.'}</p></div><ul class="res">${lis}</ul>`;
+  window.scrollTo(0,0);
+}
+function route(){
+  const h=decodeURIComponent(location.hash.replace(/^#\/?/,''));
+  const [a,...b]=h.split('/');const arg=b.join('/');
+  if(a==='s')season(arg);else if(a==='n')issue(arg);else if(a==='cerca'&&arg)search(arg);else home();
+}
+$('#sf').addEventListener('submit',e=>{e.preventDefault();const q=$('#q').value.trim();if(q)location.hash='#/cerca/'+encodeURIComponent(q)});
+document.addEventListener('keydown',e=>{
+  if(/input/i.test(e.target.tagName))return;
+  const m=location.hash.match(/^#\/n\/(.+)$/);if(!m)return;
+  const it=DATA.find(x=>x.id===decodeURIComponent(m[1]));if(!it)return;
+  const list=DATA.filter(x=>x.s===it.s&&x.ser===it.ser).sort(order);const i=list.findIndex(x=>x.id===it.id);
+  if(e.key==='ArrowLeft'&&list[i-1])location.hash='#/n/'+list[i-1].id;
+  if(e.key==='ArrowRight'&&list[i+1])location.hash='#/n/'+list[i+1].id;
+});
+fetch('data.json').then(r=>r.json()).then(d=>{DATA=d;route();window.addEventListener('hashchange',route)});
+</script>
+</body>
+</html>
